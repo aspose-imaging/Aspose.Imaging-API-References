@@ -3,7 +3,7 @@ title: com.aspose.imaging.coreexceptions
 second_title: Aspose.Imaging for Java API Reference
 description: The package contains exceptions thrown by any of the core Imaging components.
 type: docs
-weight: 15
+weight: 17
 url: /java/com.aspose.imaging.coreexceptions/
 ---
 

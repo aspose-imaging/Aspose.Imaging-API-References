@@ -67,6 +67,7 @@ The package is the core for nested packages and the most basic objects used for 
 | [ImageFilterType](../com.aspose.imaging/imagefiltertype) | Image filters to use |
 | [ImageLoadersRegistry](../com.aspose.imaging/imageloadersregistry) | Represents the image loaders registry. |
 | [ImageOptionsBase](../com.aspose.imaging/imageoptionsbase) | The image base options. |
+| [ImagePipeline](../com.aspose.imaging/imagepipeline) | Represents a deferred image processing pipeline. |
 | [ImageResizeSettings](../com.aspose.imaging/imageresizesettings) | Image resize settings class |
 | [IntRange](../com.aspose.imaging/intrange) | Class for representing sequence of elements |
 | [InterpolationMode](../com.aspose.imaging/interpolationmode) | The `com.aspose.imaging.InterpolationMode` enumeration specifies the algorithm that is used when images are scaled or rotated. |

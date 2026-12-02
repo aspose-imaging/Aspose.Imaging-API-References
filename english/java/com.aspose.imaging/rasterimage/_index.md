@@ -3,7 +3,7 @@ title: RasterImage
 second_title: Aspose.Imaging for Java API Reference
 description: Represents a raster image supporting raster graphics operations.
 type: docs
-weight: 91
+weight: 92
 url: /java/com.aspose.imaging/rasterimage/
 ---
 **Inheritance:**

@@ -15,6 +15,8 @@ is_root: true
 | [com.aspose.imaging.asynctask](./com.aspose.imaging.asynctask) | The package handles AsyncTask processing. |
 | [com.aspose.imaging.awt](./com.aspose.imaging.awt) | The package contains specific features for cooperating with java.awt.Graphic2D render. |
 | [com.aspose.imaging.brushes](./com.aspose.imaging.brushes) | The package provides helper classes and methods to work with different brush types. |
+| [com.aspose.imaging.comparers](./com.aspose.imaging.comparers) | The package handles image comparers. |
+| [com.aspose.imaging.comparers.options](./com.aspose.imaging.comparers.options) | The package handles comparer options. |
 | [com.aspose.imaging.coreexceptions](./com.aspose.imaging.coreexceptions) | The package contains exceptions thrown by any of the core Imaging components. |
 | [com.aspose.imaging.coreexceptions.compressors](./com.aspose.imaging.coreexceptions.compressors) | The package contains exceptions thrown by one of the compression algorithms supported. |
 | [com.aspose.imaging.coreexceptions.imageformats](./com.aspose.imaging.coreexceptions.imageformats) | The package contains exceptions thrown by one of the file formats supported. |

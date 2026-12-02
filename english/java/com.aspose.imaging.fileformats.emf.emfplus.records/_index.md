@@ -3,7 +3,7 @@ title: com.aspose.imaging.fileformats.emf.emfplus.records
 second_title: Aspose.Imaging for Java API Reference
 description: The package contains types MS-EMFPLUS Enhanced Metafile Format Plus Extensions 2.3 EMF Records
 type: docs
-weight: 54
+weight: 56
 url: /java/com.aspose.imaging.fileformats.emf.emfplus.records/
 ---
 
@@ -58,7 +58,7 @@ The package contains types [MS-EMFPLUS]: Enhanced Metafile Format Plus Extension
 | [EmfPlusSave](../com.aspose.imaging.fileformats.emf.emfplus.records/emfplussave) | The EmfPlusSave record saves the graphics state, identified by a specified index, on a stack of saved graphics states. |
 | [EmfPlusScaleWorldTransform](../com.aspose.imaging.fileformats.emf.emfplus.records/emfplusscaleworldtransform) | The EmfPlusScaleWorldTransform record performs a scaling on the current world space transform. |
 | [EmfPlusSerializableObject](../com.aspose.imaging.fileformats.emf.emfplus.records/emfplusserializableobject) | The EmfPlusSerializableObject record defines an image effects parameter block that has been serialized into a data buffer. |
-| [EmfPlusSetAntiAliasMode](../com.aspose.imaging.fileformats.emf.emfplus.records/emfplussetantialiasmode) | The EmfPlusSetAntiAliasMode record specifies the anti-aliasing mode for text output. |
+| [EmfPlusSetAntiAliasMode](../com.aspose.imaging.fileformats.emf.emfplus.records/emfplussetantialiasmode) | The EmfPlusSetAntiAliasMode record specifies the antialiasing mode for text output. |
 | [EmfPlusSetClipPath](../com.aspose.imaging.fileformats.emf.emfplus.records/emfplussetclippath) | The EmfPlusSetClipPath record combines the current clipping region with a graphics path. |
 | [EmfPlusSetClipRect](../com.aspose.imaging.fileformats.emf.emfplus.records/emfplussetcliprect) | The EmfPlusSetClipRect record combines the current clipping region with a rectangle. |
 | [EmfPlusSetClipRegion](../com.aspose.imaging.fileformats.emf.emfplus.records/emfplussetclipregion) | The EmfPlusSetClipRegion record combines the current clipping region with another graphics region. |

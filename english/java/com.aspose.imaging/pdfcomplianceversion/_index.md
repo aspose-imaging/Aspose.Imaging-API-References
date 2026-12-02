@@ -3,7 +3,7 @@ title: PdfComplianceVersion
 second_title: Aspose.Imaging for Java API Reference
 description: Specifies the PDF compliance level to output file.
 type: docs
-weight: 80
+weight: 81
 url: /java/com.aspose.imaging/pdfcomplianceversion/
 ---
 **Inheritance:**

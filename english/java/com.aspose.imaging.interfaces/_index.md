@@ -3,7 +3,7 @@ title: com.aspose.imaging.interfaces
 second_title: Aspose.Imaging for Java API Reference
 description: The package contains the Aspose.Imaging interfaces
 type: docs
-weight: 96
+weight: 98
 url: /java/com.aspose.imaging.interfaces/
 ---
 

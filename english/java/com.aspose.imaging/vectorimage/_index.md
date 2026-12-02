@@ -3,7 +3,7 @@ title: VectorImage
 second_title: Aspose.Imaging for Java API Reference
 description: The vector image is the base class for all type of vector images.
 type: docs
-weight: 117
+weight: 118
 url: /java/com.aspose.imaging/vectorimage/
 ---
 **Inheritance:**

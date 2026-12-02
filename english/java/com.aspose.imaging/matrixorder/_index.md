@@ -3,7 +3,7 @@ title: MatrixOrder
 second_title: Aspose.Imaging for Java API Reference
 description: Specifies the order for matrix transform operations.
 type: docs
-weight: 73
+weight: 74
 url: /java/com.aspose.imaging/matrixorder/
 ---
 **Inheritance:**

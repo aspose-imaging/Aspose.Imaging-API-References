@@ -3,7 +3,7 @@ title: OpenTypeFontsCache
 second_title: Aspose.Imaging for Java API Reference
 description: OpenTypeInfoCacheProcessor
 type: docs
-weight: 78
+weight: 79
 url: /java/com.aspose.imaging/opentypefontscache/
 ---
 **Inheritance:**

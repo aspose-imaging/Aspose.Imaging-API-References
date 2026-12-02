@@ -3,7 +3,7 @@ title: License
 second_title: Aspose.Imaging for Java API Reference
 description: Provides methods to license the component.
 type: docs
-weight: 67
+weight: 68
 url: /java/com.aspose.imaging/license/
 ---
 **Inheritance:**

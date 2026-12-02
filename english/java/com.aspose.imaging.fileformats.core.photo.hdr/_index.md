@@ -3,7 +3,7 @@ title: com.aspose.imaging.fileformats.core.photo.hdr
 second_title: Aspose.Imaging for Java API Reference
 description: The namespace HDR for hdr processing modules
 type: docs
-weight: 41
+weight: 43
 url: /java/com.aspose.imaging.fileformats.core.photo.hdr/
 ---
 

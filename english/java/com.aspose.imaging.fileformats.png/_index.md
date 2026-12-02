@@ -3,7 +3,7 @@ title: com.aspose.imaging.fileformats.png
 second_title: Aspose.Imaging for Java API Reference
 description: The package handles Png file format processing.
 type: docs
-weight: 72
+weight: 74
 url: /java/com.aspose.imaging.fileformats.png/
 ---
 

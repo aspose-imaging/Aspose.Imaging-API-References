@@ -1,7 +1,7 @@
 ---
 title: EmfPlusSetAntiAliasMode
 second_title: Aspose.Imaging for Java API Reference
-description: The EmfPlusSetAntiAliasMode record specifies the anti-aliasing mode for text output.
+description: The EmfPlusSetAntiAliasMode record specifies the antialiasing mode for text output.
 type: docs
 weight: 54
 url: /java/com.aspose.imaging.fileformats.emf.emfplus.records/emfplussetantialiasmode/
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.imaging.fileformats.emf.MetaObject](../../com.aspo
 public final class EmfPlusSetAntiAliasMode extends EmfPlusPropertyRecordType
 ```
 
-The EmfPlusSetAntiAliasMode record specifies the anti-aliasing mode for text output.
+The EmfPlusSetAntiAliasMode record specifies the antialiasing mode for text output.
 ## Constructors
 
 | Constructor | Description |
@@ -24,8 +24,8 @@ The EmfPlusSetAntiAliasMode record specifies the anti-aliasing mode for text out
 | --- | --- |
 | [getSmoothingMode()](#getSmoothingMode--) | Gets or sets the smoothing mode. |
 | [setSmoothingMode(byte value)](#setSmoothingMode-byte-) | Gets or sets the smoothing mode. |
-| [getAntiAliasing()](#getAntiAliasing--) | Gets or sets a value indicating whether [anti aliasing]. |
-| [setAntiAliasing(boolean value)](#setAntiAliasing-boolean-) | Gets or sets a value indicating whether [anti aliasing]. |
+| [getAntiAliasing()](#getAntiAliasing--) | Gets or sets a value indicating whether [antialiasing]. |
+| [setAntiAliasing(boolean value)](#setAntiAliasing-boolean-) | Gets or sets a value indicating whether [antialiasing]. |
 ### EmfPlusSetAntiAliasMode(EmfPlusRecord source) {#EmfPlusSetAntiAliasMode-com.aspose.imaging.fileformats.emf.emfplus.records.EmfPlusRecord-}
 ```
 public EmfPlusSetAntiAliasMode(EmfPlusRecord source)
@@ -72,9 +72,9 @@ public boolean getAntiAliasing()
 ```
 
 
-Gets or sets a value indicating whether [anti aliasing]. If set, anti-aliasing SHOULD be performed. If clear, anti-aliasing SHOULD NOT be performed.
+Gets or sets a value indicating whether [antialiasing]. If set, antialiasing SHOULD be performed. If clear, antialiasing SHOULD NOT be performed.
 
-Value: `true` if [anti aliasing]; otherwise, `false`.
+Value: `true` if [antialiasing]; otherwise, `false`.
 
 **Returns:**
 boolean
@@ -84,9 +84,9 @@ public void setAntiAliasing(boolean value)
 ```
 
 
-Gets or sets a value indicating whether [anti aliasing]. If set, anti-aliasing SHOULD be performed. If clear, anti-aliasing SHOULD NOT be performed.
+Gets or sets a value indicating whether [antialiasing]. If set, antialiasing SHOULD be performed. If clear, antialiasing SHOULD NOT be performed.
 
-Value: `true` if [anti aliasing]; otherwise, `false`.
+Value: `true` if [antialiasing]; otherwise, `false`.
 
 **Parameters:**
 | Parameter | Type | Description |

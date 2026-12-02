@@ -3,7 +3,7 @@ title: com.aspose.imaging.fileformats.avif
 second_title: Aspose.Imaging for Java API Reference
 description: The package handling Avif file format processing.
 type: docs
-weight: 26
+weight: 28
 url: /java/com.aspose.imaging.fileformats.avif/
 ---
 

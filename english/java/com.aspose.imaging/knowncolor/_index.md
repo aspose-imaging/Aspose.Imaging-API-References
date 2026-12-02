@@ -3,7 +3,7 @@ title: KnownColor
 second_title: Aspose.Imaging for Java API Reference
 description: Specifies the known system colors.
 type: docs
-weight: 66
+weight: 67
 url: /java/com.aspose.imaging/knowncolor/
 ---
 **Inheritance:**

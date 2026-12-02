@@ -3,7 +3,7 @@ title: com.aspose.imaging.fileformats.core.vectorpaths
 second_title: Aspose.Imaging for Java API Reference
 description: The package contains Imaging Vector Paths.
 type: docs
-weight: 42
+weight: 44
 url: /java/com.aspose.imaging.fileformats.core.vectorpaths/
 ---
 

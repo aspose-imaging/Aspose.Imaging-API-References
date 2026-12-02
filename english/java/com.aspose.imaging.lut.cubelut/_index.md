@@ -3,7 +3,7 @@ title: com.aspose.imaging.lut.cubelut
 second_title: Aspose.Imaging for Java API Reference
 description: The namespace Cube lut processing.
 type: docs
-weight: 97
+weight: 99
 url: /java/com.aspose.imaging.lut.cubelut/
 ---
 

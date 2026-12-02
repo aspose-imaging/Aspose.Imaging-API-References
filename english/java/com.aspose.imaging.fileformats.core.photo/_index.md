@@ -3,7 +3,7 @@ title: com.aspose.imaging.fileformats.core.photo
 second_title: Aspose.Imaging for Java API Reference
 description: The namespace Photo for photo processing modules
 type: docs
-weight: 40
+weight: 42
 url: /java/com.aspose.imaging.fileformats.core.photo/
 ---
 

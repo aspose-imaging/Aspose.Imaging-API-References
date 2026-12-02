@@ -3,7 +3,7 @@ title: com.aspose.imaging.extensions
 second_title: Aspose.Imaging for Java API Reference
 description: The package contains extension methods.
 type: docs
-weight: 23
+weight: 25
 url: /java/com.aspose.imaging.extensions/
 ---
 
