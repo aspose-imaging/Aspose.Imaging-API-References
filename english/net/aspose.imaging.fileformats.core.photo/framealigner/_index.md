@@ -3,7 +3,7 @@ title: Class FrameAligner
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Core.Photo.FrameAligner class. The Align frames
 type: docs
-weight: 2330
+weight: 2420
 url: /net/aspose.imaging.fileformats.core.photo/framealigner/
 ---
 ## FrameAligner class

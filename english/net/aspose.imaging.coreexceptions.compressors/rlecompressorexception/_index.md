@@ -3,7 +3,7 @@ title: Class RleCompressorException
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CoreExceptions.Compressors.RleCompressorException class. The rle compressor exception
 type: docs
-weight: 470
+weight: 560
 url: /net/aspose.imaging.coreexceptions.compressors/rlecompressorexception/
 ---
 ## RleCompressorException class

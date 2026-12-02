@@ -3,7 +3,7 @@ title: Class TiffFloatType
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Tiff.TiffTagTypes.TiffFloatType class. The tiff float type
 type: docs
-weight: 8110
+weight: 8200
 url: /net/aspose.imaging.fileformats.tiff.tifftagtypes/tifffloattype/
 ---
 ## TiffFloatType class

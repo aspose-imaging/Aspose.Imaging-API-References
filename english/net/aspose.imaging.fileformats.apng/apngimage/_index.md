@@ -3,7 +3,7 @@ title: Class ApngImage
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Apng.ApngImage class. The API for Animated PNG Animated Portable Network Graphics image file format is a versatile solution for developers looking to integrate animated content into their applications. This API offers extensive control over frame settings allowing users to define framespecific parameters including loop duration and PNG file settings. With this featurerich tool you can effortlessly manage and optimize the display of APNG images import and export images enhancing the dynamic and interactive aspects of your applications
 type: docs
-weight: 1350
+weight: 1440
 url: /net/aspose.imaging.fileformats.apng/apngimage/
 ---
 ## ApngImage class

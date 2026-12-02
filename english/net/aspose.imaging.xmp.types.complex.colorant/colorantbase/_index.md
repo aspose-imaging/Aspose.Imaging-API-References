@@ -3,7 +3,7 @@ title: Class ColorantBase
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.Xmp.Types.Complex.Colorant.ColorantBase class. Represents XMP Colorant type
 type: docs
-weight: 12180
+weight: 12280
 url: /net/aspose.imaging.xmp.types.complex.colorant/colorantbase/
 ---
 ## ColorantBase class

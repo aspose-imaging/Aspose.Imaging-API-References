@@ -3,7 +3,7 @@ title: Class WmfSetLayout
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Wmf.Objects.WmfSetLayout class. The META_SETLAYOUT record defines the layout orientation in the playback device context. The layout orientation determines the direction in which text and graphics are drawn
 type: docs
-weight: 9260
+weight: 9350
 url: /net/aspose.imaging.fileformats.wmf.objects/wmfsetlayout/
 ---
 ## WmfSetLayout class

@@ -3,7 +3,7 @@ title: Aspose.Imaging.Evalute
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace DIB header processing
 type: docs
-weight: 100
+weight: 120
 url: /net/aspose.imaging.evalute/
 ---
 The namespace DIB header processing.

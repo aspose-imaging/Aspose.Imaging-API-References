@@ -3,7 +3,7 @@ title: Aspose.Imaging.Exif.Enums
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace contains EXIF enumerations
 type: docs
-weight: 120
+weight: 140
 url: /net/aspose.imaging.exif.enums/
 ---
 The namespace contains EXIF enumerations.

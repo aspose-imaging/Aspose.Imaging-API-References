@@ -3,7 +3,7 @@ title: Enum DitheringMethods
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.DitheringMethods enum. The dithering methods used to control color conversion
 type: docs
-weight: 860
+weight: 950
 url: /net/aspose.imaging/ditheringmethods/
 ---
 ## DitheringMethods enumeration

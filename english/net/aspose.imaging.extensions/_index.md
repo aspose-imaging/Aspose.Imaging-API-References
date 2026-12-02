@@ -3,7 +3,7 @@ title: Aspose.Imaging.Extensions
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace contains extension methods
 type: docs
-weight: 130
+weight: 150
 url: /net/aspose.imaging.extensions/
 ---
 The namespace contains extension methods.

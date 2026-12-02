@@ -3,7 +3,7 @@ title: Class JpegExifData
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.Exif.JpegExifData class. EXIF data container for jpeg files
 type: docs
-weight: 1120
+weight: 1210
 url: /net/aspose.imaging.exif/jpegexifdata/
 ---
 ## JpegExifData class

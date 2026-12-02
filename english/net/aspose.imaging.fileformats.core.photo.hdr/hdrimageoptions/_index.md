@@ -3,7 +3,7 @@ title: Class HdrImageOptions
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Core.Photo.Hdr.HdrImageOptions class. The hdr image options
 type: docs
-weight: 2350
+weight: 2440
 url: /net/aspose.imaging.fileformats.core.photo.hdr/hdrimageoptions/
 ---
 ## HdrImageOptions class

@@ -3,7 +3,7 @@ title: Class CompositeException
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CompositeException class. The composite exception
 type: docs
-weight: 420
+weight: 510
 url: /net/aspose.imaging/compositeexception/
 ---
 ## CompositeException class

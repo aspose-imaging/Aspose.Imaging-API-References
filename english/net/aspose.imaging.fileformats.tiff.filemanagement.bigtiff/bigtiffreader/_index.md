@@ -3,7 +3,7 @@ title: Class BigTiffReader
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Tiff.FileManagement.BigTiff.BigTiffReader class. The little endian BigTiff reader
 type: docs
-weight: 7880
+weight: 7970
 url: /net/aspose.imaging.fileformats.tiff.filemanagement.bigtiff/bigtiffreader/
 ---
 ## BigTiffReader class

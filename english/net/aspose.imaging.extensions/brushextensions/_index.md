@@ -3,7 +3,7 @@ title: Class BrushExtensions
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.Extensions.BrushExtensions class. Contains extension methods for Brush and Brush
 type: docs
-weight: 1150
+weight: 1240
 url: /net/aspose.imaging.extensions/brushextensions/
 ---
 ## BrushExtensions class

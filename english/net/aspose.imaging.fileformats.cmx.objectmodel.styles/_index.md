@@ -3,7 +3,7 @@ title: Aspose.Imaging.FileFormats.Cmx.ObjectModel.Styles
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace handles Tiff file format processing
 type: docs
-weight: 280
+weight: 300
 url: /net/aspose.imaging.fileformats.cmx.objectmodel.styles/
 ---
 The namespace handles Tiff file format processing.

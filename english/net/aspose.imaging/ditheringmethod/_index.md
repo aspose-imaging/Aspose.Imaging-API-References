@@ -3,7 +3,7 @@ title: Enum DitheringMethod
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.DitheringMethod enum. Dithering method
 type: docs
-weight: 850
+weight: 940
 url: /net/aspose.imaging/ditheringmethod/
 ---
 ## DitheringMethod enumeration

@@ -3,7 +3,7 @@ title: Enum ExifSceneCaptureType
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.Exif.Enums.ExifSceneCaptureType enum. exif scene capture type enum
 type: docs
-weight: 1020
+weight: 1110
 url: /net/aspose.imaging.exif.enums/exifscenecapturetype/
 ---
 ## ExifSceneCaptureType enumeration

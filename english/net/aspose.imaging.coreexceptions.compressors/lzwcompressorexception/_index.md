@@ -3,7 +3,7 @@ title: Class LzwCompressorException
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CoreExceptions.Compressors.LzwCompressorException class. The lzw compressor exception
 type: docs
-weight: 460
+weight: 550
 url: /net/aspose.imaging.coreexceptions.compressors/lzwcompressorexception/
 ---
 ## LzwCompressorException class

@@ -3,7 +3,7 @@ title: Aspose.Imaging.FileFormats.BigTiff
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace handling BigTiff file format processing
 type: docs
-weight: 160
+weight: 180
 url: /net/aspose.imaging.fileformats.bigtiff/
 ---
 The namespace handling BigTiff file format processing.

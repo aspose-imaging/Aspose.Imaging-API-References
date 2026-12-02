@@ -3,7 +3,7 @@ title: Class FrameAlignerOptions
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Core.Photo.FrameAlignerOptions class. The frame aligner options
 type: docs
-weight: 2340
+weight: 2430
 url: /net/aspose.imaging.fileformats.core.photo/framealigneroptions/
 ---
 ## FrameAlignerOptions class

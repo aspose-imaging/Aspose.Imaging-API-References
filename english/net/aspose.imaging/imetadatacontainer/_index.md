@@ -3,7 +3,7 @@ title: Interface IMetadataContainer
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.IMetadataContainer interface. Image metadata container interface
 type: docs
-weight: 9740
+weight: 9830
 url: /net/aspose.imaging/imetadatacontainer/
 ---
 ## IMetadataContainer interface

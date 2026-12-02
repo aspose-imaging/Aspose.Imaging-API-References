@@ -1,11 +1,36 @@
 ---
 title: RasterImage.ApplyCubeLut
 second_title: Aspose.Imaging for .NET API Reference
-description: RasterImage method. Applies a 3D cube lookup table LUT loaded from the specified file to the pixels within the specified bounds of the image
+description: RasterImage method. Applies the specified 3D cube lookup table LUT to the entire image
 type: docs
 weight: 230
 url: /net/aspose.imaging/rasterimage/applycubelut/
 ---
+## ApplyCubeLut(CubeLut) {#applycubelut}
+
+Applies the specified 3D cube lookup table (LUT) to the entire image.
+
+```csharp
+public void ApplyCubeLut(CubeLut cubeLut)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cubeLut | CubeLut | The [`CubeLut`](../../../aspose.imaging.lut.cubelut/cubelut/) instance containing the color transformation to apply to the image pixels. |
+
+## Remarks
+
+The lookup table is applied to !:Bounds, causing all pixels within the image bounds to be processed.
+
+### See Also
+
+* class [CubeLut](../../../aspose.imaging.lut.cubelut/cubelut/)
+* class [RasterImage](../)
+* namespace [Aspose.Imaging](../../rasterimage/)
+* assembly [Aspose.Imaging](../../../)
+
+---
+
 ## ApplyCubeLut(string, Rectangle) {#applycubelut_5}
 
 Applies a 3D cube lookup table (LUT) loaded from the specified file to the pixels within the specified bounds of the image.
@@ -127,31 +152,6 @@ Image pixels within the specified region are loaded in ARGB32 format and transfo
 
 * class [CubeLut](../../../aspose.imaging.lut.cubelut/cubelut/)
 * struct [Rectangle](../../rectangle/)
-* class [RasterImage](../)
-* namespace [Aspose.Imaging](../../rasterimage/)
-* assembly [Aspose.Imaging](../../../)
-
----
-
-## ApplyCubeLut(CubeLut) {#applycubelut}
-
-Applies the specified 3D cube lookup table (LUT) to the entire image.
-
-```csharp
-public void ApplyCubeLut(CubeLut cubeLut)
-```
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| cubeLut | CubeLut | The [`CubeLut`](../../../aspose.imaging.lut.cubelut/cubelut/) instance containing the color transformation to apply to the image pixels. |
-
-## Remarks
-
-The lookup table is applied to !:Bounds, causing all pixels within the image bounds to be processed.
-
-### See Also
-
-* class [CubeLut](../../../aspose.imaging.lut.cubelut/cubelut/)
 * class [RasterImage](../)
 * namespace [Aspose.Imaging](../../rasterimage/)
 * assembly [Aspose.Imaging](../../../)

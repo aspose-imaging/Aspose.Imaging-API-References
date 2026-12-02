@@ -3,7 +3,7 @@ title: Aspose.Imaging.Exif
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace contains EXIF related helper classes and methods
 type: docs
-weight: 110
+weight: 130
 url: /net/aspose.imaging.exif/
 ---
 The namespace contains EXIF related helper classes and methods.

@@ -3,7 +3,7 @@ title: Class OdImage
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.OpenDocument.OdImage class. The open document
 type: docs
-weight: 7480
+weight: 7570
 url: /net/aspose.imaging.fileformats.opendocument/odimage/
 ---
 ## OdImage class

@@ -3,7 +3,7 @@ title: Aspose.Imaging.FileFormats.Avif
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace handling Avif file format processing
 type: docs
-weight: 150
+weight: 170
 url: /net/aspose.imaging.fileformats.avif/
 ---
 The namespace handling Avif file format processing.

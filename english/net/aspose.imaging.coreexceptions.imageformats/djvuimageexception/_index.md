@@ -3,7 +3,7 @@ title: Class DjvuImageException
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CoreExceptions.ImageFormats.DjvuImageException class. The DJVU image exception
 type: docs
-weight: 550
+weight: 640
 url: /net/aspose.imaging.coreexceptions.imageformats/djvuimageexception/
 ---
 ## DjvuImageException class

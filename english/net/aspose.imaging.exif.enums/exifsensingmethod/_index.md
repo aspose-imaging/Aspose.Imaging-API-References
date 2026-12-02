@@ -3,7 +3,7 @@ title: Enum ExifSensingMethod
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.Exif.Enums.ExifSensingMethod enum. exif sensing method enum
 type: docs
-weight: 1030
+weight: 1120
 url: /net/aspose.imaging.exif.enums/exifsensingmethod/
 ---
 ## ExifSensingMethod enumeration

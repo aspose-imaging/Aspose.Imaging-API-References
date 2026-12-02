@@ -3,7 +3,7 @@ title: Class DataStreamSupporter
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.DataStreamSupporter class. The data stream container
 type: docs
-weight: 820
+weight: 910
 url: /net/aspose.imaging/datastreamsupporter/
 ---
 ## DataStreamSupporter class

@@ -3,7 +3,7 @@ title: Class DeflateCompressorException
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CoreExceptions.Compressors.DeflateCompressorException class. The Deflate compressor exception
 type: docs
-weight: 450
+weight: 540
 url: /net/aspose.imaging.coreexceptions.compressors/deflatecompressorexception/
 ---
 ## DeflateCompressorException class

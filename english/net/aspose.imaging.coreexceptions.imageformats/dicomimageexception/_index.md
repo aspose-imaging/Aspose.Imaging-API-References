@@ -3,7 +3,7 @@ title: Class DicomImageException
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CoreExceptions.ImageFormats.DicomImageException class. The Dicom image exception
 type: docs
-weight: 540
+weight: 630
 url: /net/aspose.imaging.coreexceptions.imageformats/dicomimageexception/
 ---
 ## DicomImageException class

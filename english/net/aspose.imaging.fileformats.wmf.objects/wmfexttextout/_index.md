@@ -3,7 +3,7 @@ title: Class WmfExtTextOut
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Wmf.Objects.WmfExtTextOut class. Wmf ext text out
 type: docs
-weight: 8860
+weight: 8950
 url: /net/aspose.imaging.fileformats.wmf.objects/wmfexttextout/
 ---
 ## WmfExtTextOut class

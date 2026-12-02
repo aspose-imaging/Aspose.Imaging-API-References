@@ -3,7 +3,7 @@ title: Class TiffImageException
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CoreExceptions.ImageFormats.TiffImageException class. The Tiff image exception
 type: docs
-weight: 650
+weight: 740
 url: /net/aspose.imaging.coreexceptions.imageformats/tiffimageexception/
 ---
 ## TiffImageException class

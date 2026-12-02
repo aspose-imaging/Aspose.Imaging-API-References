@@ -3,7 +3,7 @@ title: Class CubeLut
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.Lut.CubeLut.CubeLut class. Represents a 3dimensional lookup table LUT loaded from a .cube file
 type: docs
-weight: 10800
+weight: 10900
 url: /net/aspose.imaging.lut.cubelut/cubelut/
 ---
 ## CubeLut class

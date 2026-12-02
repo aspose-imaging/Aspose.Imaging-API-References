@@ -3,7 +3,7 @@ title: Class CdrDictionaryItem
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Cdr.Objects.CdrDictionaryItem class. The cdr dictionary item
 type: docs
-weight: 1570
+weight: 1660
 url: /net/aspose.imaging.fileformats.cdr.objects/cdrdictionaryitem/
 ---
 ## CdrDictionaryItem class

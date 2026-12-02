@@ -3,7 +3,7 @@ title: Aspose.Imaging.FileFormats.Core.Photo
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace Photo for photo processing modules
 type: docs
-weight: 290
+weight: 310
 url: /net/aspose.imaging.fileformats.core.photo/
 ---
 The namespace Photo for photo processing modules

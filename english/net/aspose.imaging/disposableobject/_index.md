@@ -3,7 +3,7 @@ title: Class DisposableObject
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.DisposableObject class. Represents disposable object
 type: docs
-weight: 830
+weight: 920
 url: /net/aspose.imaging/disposableobject/
 ---
 ## DisposableObject class

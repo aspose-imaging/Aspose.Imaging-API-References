@@ -3,7 +3,7 @@ title: Aspose.Imaging.FileFormats.Cdr.Objects
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace handles Cdr file format processing
 type: docs
-weight: 220
+weight: 240
 url: /net/aspose.imaging.fileformats.cdr.objects/
 ---
 The namespace handles Cdr file format processing.

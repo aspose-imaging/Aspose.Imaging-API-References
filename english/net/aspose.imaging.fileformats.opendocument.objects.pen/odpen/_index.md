@@ -3,7 +3,7 @@ title: Class OdPen
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.OpenDocument.Objects.Pen.OdPen class. The open document pen
 type: docs
-weight: 7460
+weight: 7550
 url: /net/aspose.imaging.fileformats.opendocument.objects.pen/odpen/
 ---
 ## OdPen class

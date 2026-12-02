@@ -3,7 +3,7 @@ title: Class ApngFrame
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Apng.ApngFrame class. Craft animated PNG APNG image frames from singlepage raster images with our API. Seamlessly set animation and frame duration program the number of frames and adjust gamma and contrast levels ensuring captivating and customizable animations tailored to your vision
 type: docs
-weight: 1340
+weight: 1430
 url: /net/aspose.imaging.fileformats.apng/apngframe/
 ---
 ## ApngFrame class

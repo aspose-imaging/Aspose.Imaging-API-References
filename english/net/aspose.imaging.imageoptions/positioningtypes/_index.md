@@ -3,7 +3,7 @@ title: Enum PositioningTypes
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.ImageOptions.PositioningTypes enum. Positioning and size types for graphics scene
 type: docs
-weight: 10530
+weight: 10620
 url: /net/aspose.imaging.imageoptions/positioningtypes/
 ---
 ## PositioningTypes enumeration

@@ -15,6 +15,8 @@ is_root: true
 | [Aspose.Imaging.ApsBuilder.Dib](./aspose.imaging.apsbuilder.dib/) | The namespace DIB header processing. |
 | [Aspose.Imaging.AsyncTask](./aspose.imaging.asynctask/) | The namespace handles AsyncTask processing. |
 | [Aspose.Imaging.Brushes](./aspose.imaging.brushes/) | The namespace provides helper classes and methods to work with different brush types. |
+| [Aspose.Imaging.Comparers](./aspose.imaging.comparers/) | The namespace handles image comparers. |
+| [Aspose.Imaging.Comparers.Options](./aspose.imaging.comparers.options/) | The namespace handles comparer options. |
 | [Aspose.Imaging.CoreExceptions](./aspose.imaging.coreexceptions/) | The namespace contains exceptions thrown by any of the core Imaging components. |
 | [Aspose.Imaging.CoreExceptions.Compressors](./aspose.imaging.coreexceptions.compressors/) | The namespace contains exceptions thrown by one of the compression algorithms supported. |
 | [Aspose.Imaging.CoreExceptions.ImageFormats](./aspose.imaging.coreexceptions.imageformats/) | The namespace contains exceptions thrown by one of the file formats supported. |

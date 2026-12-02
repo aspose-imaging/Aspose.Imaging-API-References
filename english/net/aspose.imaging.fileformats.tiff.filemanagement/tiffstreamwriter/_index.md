@@ -3,7 +3,7 @@ title: Class TiffStreamWriter
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Tiff.FileManagement.TiffStreamWriter class. The Tiff stream writer
 type: docs
-weight: 7960
+weight: 8050
 url: /net/aspose.imaging.fileformats.tiff.filemanagement/tiffstreamwriter/
 ---
 ## TiffStreamWriter class
@@ -11,7 +11,7 @@ url: /net/aspose.imaging.fileformats.tiff.filemanagement/tiffstreamwriter/
 The Tiff stream writer.
 
 ```csharp
-public class TiffStreamWriter : #=zygOtBeIKUDzJdDHl4GuDPXSj__XIaD1MbEarYd7omcYj6ZqKmRDzPws=
+public class TiffStreamWriter : #=zXRZAQtJ9rWyCBEnh7jwWpcLkONMNUhQzzoB5KkUcMJGTtGogYnUpxEQ=
 ```
 
 ## Constructors

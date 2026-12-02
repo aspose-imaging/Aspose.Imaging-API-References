@@ -3,7 +3,7 @@ title: Class ImageLoadException
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CoreExceptions.ImageLoadException class. The image load exception. Occurs during image loading
 type: docs
-weight: 660
+weight: 750
 url: /net/aspose.imaging.coreexceptions/imageloadexception/
 ---
 ## ImageLoadException class

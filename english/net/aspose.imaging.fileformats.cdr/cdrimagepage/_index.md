@@ -3,7 +3,7 @@ title: Class CdrImagePage
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Cdr.CdrImagePage class. The Cdr image page
 type: docs
-weight: 1480
+weight: 1570
 url: /net/aspose.imaging.fileformats.cdr/cdrimagepage/
 ---
 ## CdrImagePage class

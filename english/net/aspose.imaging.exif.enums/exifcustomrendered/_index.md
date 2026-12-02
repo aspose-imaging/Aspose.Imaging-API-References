@@ -3,7 +3,7 @@ title: Enum ExifCustomRendered
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.Exif.Enums.ExifCustomRendered enum. exif custom rendered enum
 type: docs
-weight: 910
+weight: 1000
 url: /net/aspose.imaging.exif.enums/exifcustomrendered/
 ---
 ## ExifCustomRendered enumeration

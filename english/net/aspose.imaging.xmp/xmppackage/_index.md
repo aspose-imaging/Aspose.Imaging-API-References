@@ -3,7 +3,7 @@ title: Class XmpPackage
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.Xmp.XmpPackage class. Represents base abstraction for XMP package
 type: docs
-weight: 12470
+weight: 12570
 url: /net/aspose.imaging.xmp/xmppackage/
 ---
 ## XmpPackage class

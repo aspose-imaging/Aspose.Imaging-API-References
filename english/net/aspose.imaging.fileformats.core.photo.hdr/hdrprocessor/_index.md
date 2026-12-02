@@ -3,7 +3,7 @@ title: Class HdrProcessor
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Core.Photo.Hdr.HdrProcessor class. The HDR processor
 type: docs
-weight: 2360
+weight: 2450
 url: /net/aspose.imaging.fileformats.core.photo.hdr/hdrprocessor/
 ---
 ## HdrProcessor class

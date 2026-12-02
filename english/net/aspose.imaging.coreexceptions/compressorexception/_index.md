@@ -3,7 +3,7 @@ title: Class CompressorException
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CoreExceptions.CompressorException class. The compressor exception
 type: docs
-weight: 440
+weight: 530
 url: /net/aspose.imaging.coreexceptions/compressorexception/
 ---
 ## CompressorException class

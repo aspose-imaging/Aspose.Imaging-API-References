@@ -3,7 +3,7 @@ title: Enum CompositingQuality
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CompositingQuality enum. Specifies the quality level to use during compositing
 type: docs
-weight: 430
+weight: 520
 url: /net/aspose.imaging/compositingquality/
 ---
 ## CompositingQuality enumeration

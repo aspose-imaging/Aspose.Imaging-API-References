@@ -3,7 +3,7 @@ title: Class DigitalSignatureException
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CoreExceptions.DigitalSignatureException class. Represents errors that occur during steganography operations
 type: docs
-weight: 490
+weight: 580
 url: /net/aspose.imaging.coreexceptions/digitalsignatureexception/
 ---
 ## DigitalSignatureException class

@@ -3,7 +3,7 @@ title: Class WmfRecord
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Wmf.Objects.WmfRecord class. The Wmf Record
 type: docs
-weight: 9100
+weight: 9190
 url: /net/aspose.imaging.fileformats.wmf.objects/wmfrecord/
 ---
 ## WmfRecord class

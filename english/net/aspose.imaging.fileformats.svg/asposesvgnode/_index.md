@@ -3,7 +3,7 @@ title: Class AsposeSvgNode
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Svg.AsposeSvgNode class. The AsposeSvgNode
 type: docs
-weight: 7610
+weight: 7700
 url: /net/aspose.imaging.fileformats.svg/asposesvgnode/
 ---
 ## AsposeSvgNode class
@@ -11,7 +11,7 @@ url: /net/aspose.imaging.fileformats.svg/asposesvgnode/
 The AsposeSvgNode
 
 ```csharp
-public class AsposeSvgNode : #=z36SZ_on_Vlu$KwnDz2BcHLIIL_Gw
+public class AsposeSvgNode : #=zvqu3KfAFuSqyOceCovtf64D4z8BM
 ```
 
 ## Constructors

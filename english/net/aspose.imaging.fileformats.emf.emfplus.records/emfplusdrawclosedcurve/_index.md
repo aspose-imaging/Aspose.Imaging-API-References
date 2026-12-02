@@ -3,7 +3,7 @@ title: Class EmfPlusDrawClosedCurve
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Emf.EmfPlus.Records.EmfPlusDrawClosedCurve class. The EmfPlusDrawClosedCurve record specifies drawing a closed cardinal spline
 type: docs
-weight: 6040
+weight: 6130
 url: /net/aspose.imaging.fileformats.emf.emfplus.records/emfplusdrawclosedcurve/
 ---
 ## EmfPlusDrawClosedCurve class

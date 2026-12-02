@@ -3,7 +3,7 @@ title: Aspose.Imaging.FileFormats.Eps
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace contains EPS format type
 type: docs
-weight: 460
+weight: 480
 url: /net/aspose.imaging.fileformats.eps/
 ---
 The namespace contains EPS format type

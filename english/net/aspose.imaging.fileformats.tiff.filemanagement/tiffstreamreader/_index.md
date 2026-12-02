@@ -3,7 +3,7 @@ title: Class TiffStreamReader
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Tiff.FileManagement.TiffStreamReader class. The tiff stream for handling little endian tiff file format
 type: docs
-weight: 7950
+weight: 8040
 url: /net/aspose.imaging.fileformats.tiff.filemanagement/tiffstreamreader/
 ---
 ## TiffStreamReader class
@@ -11,7 +11,7 @@ url: /net/aspose.imaging.fileformats.tiff.filemanagement/tiffstreamreader/
 The tiff stream for handling little endian tiff file format.
 
 ```csharp
-public class TiffStreamReader : #=zygOtBeIKUDzJdDHl4GuDPXSj__XIaD1MbEarYd7omcYj6ZqKmRDzPws=
+public class TiffStreamReader : #=zXRZAQtJ9rWyCBEnh7jwWpcLkONMNUhQzzoB5KkUcMJGTtGogYnUpxEQ=
 ```
 
 ## Constructors

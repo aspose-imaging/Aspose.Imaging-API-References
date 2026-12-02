@@ -3,7 +3,7 @@ title: Aspose.Imaging.Dithering
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace provides different helper classes for color dithering
 type: docs
-weight: 90
+weight: 110
 url: /net/aspose.imaging.dithering/
 ---
 The namespace provides different helper classes for color dithering.

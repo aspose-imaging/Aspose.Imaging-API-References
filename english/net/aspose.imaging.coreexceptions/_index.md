@@ -3,7 +3,7 @@ title: Aspose.Imaging.CoreExceptions
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace contains exceptions thrown by any of the core Imaging components
 type: docs
-weight: 50
+weight: 70
 url: /net/aspose.imaging.coreexceptions/
 ---
 The namespace contains exceptions thrown by any of the core Imaging components.

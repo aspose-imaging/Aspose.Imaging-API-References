@@ -3,7 +3,7 @@ title: Class WatermarkRemover
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.Watermark.WatermarkRemover class. The class intended for manipulation the watermark
 type: docs
-weight: 11880
+weight: 11980
 url: /net/aspose.imaging.watermark/watermarkremover/
 ---
 ## WatermarkRemover class

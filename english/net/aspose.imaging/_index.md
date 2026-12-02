@@ -42,6 +42,7 @@ The namespace is the core for nested namespaces and the most basic objects used 
 | [ImageExportersRegistry](./imageexportersregistry/) | Represents the image exporters registry. |
 | [ImageLoadersRegistry](./imageloadersregistry/) | Represents the image loaders registry. |
 | [ImageOptionsBase](./imageoptionsbase/) | The image base options. |
+| [ImagePipeline](./imagepipeline/) | Represents a deferred image processing pipeline. |
 | [ImageResizeSettings](./imageresizesettings/) | Image resize settings class |
 | [IntRange](./intrange/) | Class for representing sequence of elements |
 | [License](./license/) | Provides methods to license the component. |

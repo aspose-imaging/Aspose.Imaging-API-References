@@ -3,7 +3,7 @@ title: Class CmxOutline
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Cmx.ObjectModel.Styles.CmxOutline class. Represents an outline style
 type: docs
-weight: 2310
+weight: 2400
 url: /net/aspose.imaging.fileformats.cmx.objectmodel.styles/cmxoutline/
 ---
 ## CmxOutline class

@@ -3,7 +3,7 @@ title: Aspose.Imaging.FileFormats.Dicom
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace handles Dicom file format processin
 type: docs
-weight: 320
+weight: 340
 url: /net/aspose.imaging.fileformats.dicom/
 ---
 The namespace handles Dicom file format processin

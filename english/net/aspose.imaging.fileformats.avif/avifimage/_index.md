@@ -3,7 +3,7 @@ title: Class AvifImage
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Avif.AvifImage class. The Avif image
 type: docs
-weight: 1360
+weight: 1450
 url: /net/aspose.imaging.fileformats.avif/avifimage/
 ---
 ## AvifImage class

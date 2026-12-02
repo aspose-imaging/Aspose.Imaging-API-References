@@ -3,7 +3,7 @@ title: Class DataMissmatchError
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.CoreExceptions.DataMissmatchError class. Data mismatch exception class
 type: docs
-weight: 480
+weight: 570
 url: /net/aspose.imaging.coreexceptions/datamissmatcherror/
 ---
 ## DataMissmatchError class

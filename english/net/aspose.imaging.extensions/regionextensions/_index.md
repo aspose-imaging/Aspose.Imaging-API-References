@@ -3,7 +3,7 @@ title: Class RegionExtensions
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.Extensions.RegionExtensions class. Contains extension methods for the Region class
 type: docs
-weight: 1290
+weight: 1380
 url: /net/aspose.imaging.extensions/regionextensions/
 ---
 ## RegionExtensions class

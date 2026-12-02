@@ -3,7 +3,7 @@ title: Aspose.Imaging.FileFormats.Apng
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace handles Apng file format processing
 type: docs
-weight: 140
+weight: 160
 url: /net/aspose.imaging.fileformats.apng/
 ---
 The namespace handles Apng file format processing.

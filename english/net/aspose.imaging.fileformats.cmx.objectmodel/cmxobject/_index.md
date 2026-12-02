@@ -3,7 +3,7 @@ title: Class CmxObject
 second_title: Aspose.Imaging for .NET API Reference
 description: Aspose.Imaging.FileFormats.Cmx.ObjectModel.CmxObject class. Object containing information about the graphic element
 type: docs
-weight: 2020
+weight: 2110
 url: /net/aspose.imaging.fileformats.cmx.objectmodel/cmxobject/
 ---
 ## CmxObject class

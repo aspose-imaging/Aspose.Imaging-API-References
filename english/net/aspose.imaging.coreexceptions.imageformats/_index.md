@@ -3,7 +3,7 @@ title: Aspose.Imaging.CoreExceptions.ImageFormats
 second_title: Aspose.Imaging for .NET API Reference
 description: The namespace contains exceptions thrown by one of the file formats supported
 type: docs
-weight: 70
+weight: 90
 url: /net/aspose.imaging.coreexceptions.imageformats/
 ---
 The namespace contains exceptions thrown by one of the file formats supported.
