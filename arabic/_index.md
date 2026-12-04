@@ -2,6 +2,9 @@
 title: Aspose.Imaging عائلة المنتج
 additionalTitle: مراجع Aspose API
 type: docs
+layout: family
+family: imaging
+family_translated: [net, python-net, java]
 description: "قم بتطوير محول الصور ومعالجة صور المستندات المستضافة ذاتيًا أو التطبيقات السحابية باستخدام Aspose. تصوير واجهات برمجة تطبيقات سهلة الاستخدام. Aspose.Imaging متاح لـ .NET و Java والأنظمة الأساسية الأخرى."
 weight: 10
 url: /ar/
