@@ -2,6 +2,9 @@
 title: Famille de produits Aspose.Imaging
 additionalTitle: Références API Aspose
 type: docs
+layout: family
+family: imaging
+family_translated: [net, python-net, java]
 description: "Développez des applications de conversion d'images et de traitement d'images de documents auto-hébergées ou cloud avec les API Aspose.Imaging faciles à utiliser. Aspose.Imaging est disponible pour .NET, Java et d'autres plates-formes."
 weight: 10
 url: /fr/

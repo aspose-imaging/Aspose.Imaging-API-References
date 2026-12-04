@@ -2,6 +2,9 @@
 title: Aspose.Imaging Ürün Ailesi
 additionalTitle: Aspose API Referansları
 type: docs
+layout: family
+family: imaging
+family_translated: [net, python-net, java]
 description: "Aspose.Imaging kullanımı kolay API'leri ile görüntü dönüştürücü ve belge görüntü işleme kendi kendine barındırılan veya bulut uygulamaları geliştirin. Aspose.Imaging, .NET, Java ve diğer platformlar için mevcuttur."
 weight: 10
 url: /tr/
